@@ -1,0 +1,479 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Categories</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="Style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+</head>
+<body>
+<div class="animate-left-right">
+<header class="header">
+
+  <!-- LEFT: Logo -->
+  <div class="logo-section">
+    <img src="Images/logo.png" alt="Logo">
+    <p class="brand-text">VibeyGiftory</p>
+  </div>
+
+  <!-- CENTER: Nav + Search -->
+  <div class="center-section">
+
+    <nav class="nav-links">
+      <a href="Index.html">Home</a>
+      <a href="Categories.html">Categories</a>
+      <a href="Gallery.html">Gallery</a>
+      <a href="Blogs.html">Blogs</a>
+      <a href="ContactUs.html">Contact us</a>
+      <a href="AboutUs.html">About us</a>
+    </nav>
+
+    <!-- Search UNDER nav -->
+    <div class="search-box">
+      <input type="text" placeholder="Search">
+      <i class="fa fa-search"></i>
+    </div>
+
+  </div>
+
+  <!-- RIGHT: Register / Icons -->
+  <div class="actions">
+
+    <div class="icons" id="icons">
+     <img src="Images/user.png" alt="User" class="icon-img user-icon">
+      <i class="fa fa-heart"></i>
+      <i class="fa fa-shopping-cart"></i>
+      <i class="fa fa-bell"></i>
+    </div>
+
+    <button class="register-btn" id="registerBtn">Register</button>
+  </div>
+
+</header>
+
+
+
+<section class="category-hero">
+  <img src="Images/gifts.png" alt="">
+  <img src="Images/success.png" alt="">
+  <img src="Images/photo.png" alt="">
+</section>
+
+
+<section class="categories-section">
+
+  <h2 class="categories-title">categories</h2>
+  <h3 class="categories-title1">Filter Section</h3>
+
+  <div class="filter-wrapper">
+
+    <!-- LEFT FILTERS -->
+    <div class="filters">
+
+      <!-- Occasion -->
+      <div class="filter-box">
+  <h4 onclick="toggleFilter(this)">
+    Occasion
+    <span class="arrow">⌄</span>
+  </h4>
+
+  <div class="filter-content">
+    <label><input type="radio" name="occasion"> Birthday</label>
+    <label><input type="radio" name="occasion"> Anniversary</label>
+    <label><input type="radio" name="occasion"> Wedding</label>
+    <label><input type="radio" name="occasion"> Engagement</label>
+
+    <button class="submit-btn">Submit</button>
+  </div>
+</div>
+
+
+      <!-- Gift Type -->
+      <div class="filter-box">
+        <h4 onclick="toggleFilter(this)">
+            Gift type <span>⌃</span>
+        </h4>
+         <div class="filter-content">
+        <label><input type="radio" name="gift"> Personalized</label>
+        <label><input type="radio"> Home Decor</label>
+        <label><input type="radio"> Tech Gadgets</label>
+        <label><input type="radio"> Toys & Games</label>
+
+        <button class="submit-btn">Submit</button>
+      </div>
+      </div>
+
+      <!-- Price Type -->
+      <div class="filter-box">
+        <h4 onclick="toggleFilter(this)">
+            Price type <span>⌃</span>
+        </h4>
+         <div class="filter-content">
+        <label><input type="radio"> Under $10</label>
+        <label><input type="radio"> $10 – $25</label>
+        <label><input type="radio"> $25 – $50</label>
+        <label><input type="radio"> Over $200</label>
+        <button class="submit-btn">Submit</button>
+      </div>
+      </div>
+
+      <!-- Delivery -->
+      <div class="filter-box">
+        <h4 onclick="toggleFilter(this)">
+            Delivery <span>⌃</span>
+        </h4>
+         <div class="filter-content">
+        <label><input type="radio"> Same-Day</label>
+        <label><input type="radio"> Next-Day</label>
+        <label><input type="radio"> Scheduled</label>
+        <label><input type="radio"> Express</label>
+        <button class="submit-btn">Submit</button>
+      </div>
+      </div>
+
+
+    </div>
+
+    <!-- RIGHT BUTTON -->
+    <div class="explore-area">
+      <a href="ExploreNow.html">
+      <button class="explore-btn1">Explore now</button>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+<section class="category-products">
+  <div class="product-grid1">
+
+    <!-- CARD 1 -->
+    <div class="product-card1">
+      <div class="image-box1">
+        <img src="Images/image 10.png" alt="Product">
+        <span class="heart1">♡</span>
+      </div>
+
+      <h4>The Picture Cup set</h4>
+      <p class="price1">Rs: 1000 Per Package</p>
+
+      <div class="btn-row1">
+        <a href="ShopNow.html">
+        <button class="shop-btn1">Shop now</button></a>
+        <button class="custom-btn1">Customize</button>
+      </div>
+    </div>
+
+ <!-- CARD 1 -->
+    <div class="product-card1">
+      <div class="image-box1">
+        <img src="Images/image 20.png" alt="Product">
+        <span class="heart1">♡</span>
+      </div>
+
+      <h4>The Picture Cup set</h4>
+      <p class="price1">Rs: 1000 Per Package</p>
+
+      <div class="btn-row1">
+        <a href="ShopNow.html">
+        <button class="shop-btn1">Shop now</button></a>
+        <button class="custom-btn1">Customize</button>
+      </div>
+    </div>
+
+
+     <!-- CARD 1 -->
+    <div class="product-card1">
+      <div class="image-box1">
+        <img src="Images/image 21.png" alt="Product">
+        <span class="heart1">♡</span>
+      </div>
+
+      <h4>The Picture Cup set</h4>
+      <p class="price1">Rs: 1000 Per Package</p>
+
+      <div class="btn-row1">
+        <a href="ShopNow.html">
+        <button class="shop-btn1">Shop now</button></a>
+        <button class="custom-btn1">Customize</button>
+      </div>
+    </div>
+
+
+     <!-- CARD 1 -->
+    <div class="product-card1">
+      <div class="image-box1">
+        <img src="Images/image 22.png" alt="Product">
+        <span class="heart1">♡</span>
+      </div>
+
+      <h4>The Picture Cup set</h4>
+      <p class="price1">Rs: 1000 Per Package</p>
+
+      <div class="btn-row1">
+        <a href="ShopNow.html">
+        <button class="shop-btn1">Shop now</button></a>
+        <button class="custom-btn1">Customize</button>
+      </div>
+    </div>
+
+     <!-- CARD 1 -->
+    <div class="product-card1">
+      <div class="image-box1">
+        <img src="Images/image 23.png" alt="Product">
+        <span class="heart1">♡</span>
+      </div>
+
+      <h4>The Picture Cup set</h4>
+      <p class="price1">Rs: 1000 Per Package</p>
+
+      <div class="btn-row1">
+        <a href="ShopNow.html">
+        <button class="shop-btn1">Shop now</button></a>
+        <button class="custom-btn1">Customize</button>
+      </div>
+    </div>
+
+
+     <!-- CARD 1 -->
+    <div class="product-card1">
+      <div class="image-box1">
+        <img src="Images/image 24.png" alt="Product">
+        <span class="heart1">♡</span>
+      </div>
+
+      <h4>The Picture Cup set</h4>
+      <p class="price1">Rs: 1000 Per Package</p>
+
+      <div class="btn-row1">
+        <a href="ShopNow.html">
+        <button class="shop-btn1">Shop now</button></a>
+        <button class="custom-btn1">Customize</button>
+      </div>
+    </div>
+
+
+
+     <!-- CARD 1 -->
+    <div class="product-card1">
+      <div class="image-box1">
+        <img src="Images/image 25.png" alt="Product">
+        <span class="heart1">♡</span>
+      </div>
+
+      <h4>The Picture Cup set</h4>
+      <p class="price1">Rs: 1000 Per Package</p>
+
+      <div class="btn-row1">
+        <a href="ShopNow.html">
+        <button class="shop-btn1">Shop now</button></a>
+        <button class="custom-btn1">Customize</button>
+      </div>
+    </div>
+
+
+     <!-- CARD 1 -->
+    <div class="product-card1">
+      <div class="image-box1">
+        <img src="Images/image 26.png" alt="Product">
+        <span class="heart1">♡</span>
+      </div>
+
+      <h4>The Picture Cup set</h4>
+      <p class="price1">Rs: 1000 Per Package</p>
+
+      <div class="btn-row1">
+        <a href="ShopNow.html">
+        <button class="shop-btn1">Shop now</button></a>
+        <button class="custom-btn1">Customize</button>
+      </div>
+    </div>
+
+
+     <!-- CARD 1 -->
+    <div class="product-card1">
+      <div class="image-box1">
+        <img src="Images/image 27.png" alt="Product">
+        <span class="heart1">♡</span>
+      </div>
+
+      <h4>The Picture Cup set</h4>
+      <p class="price1">Rs: 1000 Per Package</p>
+
+      <div class="btn-row1">
+        <a href="ShopNow.html">
+        <button class="shop-btn1">Shop now</button></a>
+        <button class="custom-btn1">Customize</button>
+      </div>
+    </div>
+
+
+     <!-- CARD 1 -->
+    <div class="product-card1">
+      <div class="image-box1">
+        <img src="Images/image 15.png" alt="Product">
+        <span class="heart1">♡</span>
+      </div>
+
+      <h4>The Picture Cup set</h4>
+      <p class="price1">Rs: 1000 Per Package</p>
+
+      <div class="btn-row1">
+        <a href="ShopNow.html">
+        <button class="shop-btn1">Shop now</button></a>
+        <button class="custom-btn1">Customize</button>
+      </div>
+    </div>
+
+
+     <!-- CARD 1 -->
+    <div class="product-card1">
+      <div class="image-box1">
+        <img src="Images/image 18.png" alt="Product">
+        <span class="heart1">♡</span>
+      </div>
+
+      <h4>The Picture Cup set</h4>
+      <p class="price1">Rs: 1000 Per Package</p>
+
+      <div class="btn-row1">
+        <a href="ShopNow.html">
+        <button class="shop-btn1">Shop now</button></a>
+        <button class="custom-btn1">Customize</button>
+      </div>
+    </div>
+
+
+     <!-- CARD 1 -->
+    <div class="product-card1">
+      <div class="image-box1">
+        <img src="Images/image 19.png" alt="Product">
+        <span class="heart1">♡</span>
+      </div>
+
+      <h4>The Picture Cup set</h4>
+      <p class="price1">Rs: 1000 Per Package</p>
+
+      <div class="btn-row1">
+        <a href="ShopNow.html">
+        <button class="shop-btn1">Shop now</button></a>
+        <button class="custom-btn1">Customize</button>
+      </div>
+    </div>
+
+
+
+    <!-- COPY THIS CARD 11 MORE TIMES -->
+    
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Column 1 : Logo -->
+    <div class="footer-col logo-col">
+      <img src="Images/logo.png" alt="VibeyGifts Logo" class="footer-logo">
+      <p class="brand-text">VibeyGifts</p>
+    </div>
+
+    <!-- Column 2 : Customer Service -->
+    <div class="footer-col">
+      <h4>Customer service</h4>
+      <ul>
+        <li>My Account</li>
+        <li>Checkup</li>
+        <li>FAQ</li>
+        <li>Return</li>
+      </ul>
+    </div>
+
+    <!-- Column 3 : Company -->
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li>About us</li>
+        <li>Blogs</li>
+        <li>Contact us</li>
+        <li>Career</li>
+      </ul>
+    </div>
+
+    <!-- Column 4 : Our information -->
+    <div class="footer-col">
+      <h4>Our information</h4>
+      <ul>
+        <li>Privacy</li>
+        <li>Terms & Condition</li>
+        <li>Customer Feed back</li>
+      </ul>
+    </div>
+
+    <!-- Column 5 : Contact -->
+    <div class="footer-col contact-col">
+      <p><strong>Mobile:</strong> 123-456-789</p>
+      <p><strong>Email:</strong> Vibeygif@gmail.com</p>
+      <p><strong>Address:</strong> 12,,north city-001</p>
+
+      <div class="social-icons">
+        <i class="fab fa-whatsapp"></i>
+        <i class="fab fa-facebook-f"></i>
+        <i class="fab fa-instagram"></i>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Copyright -->
+  <div class="footer-bottom">
+    <p>© 2025 Gifty.co. All rights reserved.</p>
+    <p>Terms & Conditions | Privacy Policy</p>
+  </div>
+</footer>
+
+
+
+
+
+
+
+<script>
+function toggleFilter(titleEl) {
+  const box = titleEl.parentElement;
+  box.classList.toggle("active");
+}
+</script>
+
+
+
+<script src="script.js">
+
+</script>
+</div>
+
+</body>
+</html>

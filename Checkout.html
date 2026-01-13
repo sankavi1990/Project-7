@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Checkout</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="Style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+</head>
+<body>
+  <div class="animate-bottom-top">
+
+<header class="header">
+
+  <!-- LEFT: Logo -->
+  <div class="logo-section">
+    <img src="Images/logo.png" alt="Logo">
+    <p class="brand-text">VibeyGiftory</p>
+  </div>
+
+  <!-- CENTER: Nav + Search -->
+  <div class="center-section">
+
+    <nav class="nav-links">
+      <a href="Index.html">Home</a>
+      <a href="Categories.html">Categories</a>
+      <a href="Gallery.html">Gallery</a>
+      <a href="Blogs.html">Blogs</a>
+      <a href="ContactUs.html">Contact us</a>
+      <a href="AboutUs.html">About us</a>
+    </nav>
+
+    <!-- Search UNDER nav -->
+    <div class="search-box">
+      <input type="text" placeholder="Search">
+      <i class="fa fa-search"></i>
+    </div>
+
+  </div>
+
+  <!-- RIGHT: Register / Icons -->
+  <div class="actions">
+
+    <div class="icons" id="icons">
+     <img src="Images/user.png" alt="User" class="icon-img user-icon">
+      <i class="fa fa-heart"></i>
+      <i class="fa fa-shopping-cart"></i>
+      <i class="fa fa-bell"></i>
+    </div>
+
+    <button class="register-btn" id="registerBtn">Register</button>
+  </div>
+
+</header>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="checkout-container">
+
+  <!-- LEFT : BILLING DETAILS -->
+  <div class="checkout-left">
+    <h3>Billing Details</h3>
+
+    <div class="form-row">
+      <div>
+        <label>First Name*</label>
+        <input type="text" placeholder="Ex: John">
+      </div>
+      <div>
+        <label>Last Name*</label>
+        <input type="text" placeholder="Ex: Doe">
+      </div>
+    </div>
+
+    <label>Country*</label>
+    <input type="text" placeholder="Select Country">
+
+    <label>Street Address*</label>
+    <input type="text" placeholder="Enter Street Address">
+
+    <label>City*</label>
+    <input type="text" placeholder="Select City">
+
+    <label>State*</label>
+    <input type="text" placeholder="Select State">
+
+    <label>Zip Code*</label>
+    <input type="text" placeholder="Select Zipcode">
+
+    <label>Phone*</label>
+    <input type="text" placeholder="Enter Phone number">
+
+    <label>E-mail*</label>
+    <input type="email" placeholder="Enter E-mail Id">
+
+    <div class="address-options">
+      <button class="address-btn">Use a different billing address</button>
+      <button class="address-btn">Same as shipping address</button>
+    </div>
+  </div>
+
+  <!-- RIGHT : ORDER SUMMARY -->
+  <div class="checkout-right6">
+
+    <div class="order-summary6">
+      <h4>Order Summary</h4>
+
+      <div class="summary-row6">
+        <span>Items</span><span>1</span>
+      </div>
+      <div class="summary-row6">
+        <span>Subtotal</span><span>Rs.1200</span>
+      </div>
+      <div class="summary-row6">
+        <span>Shipping</span><span>Rs.0.00</span>
+      </div>
+      <div class="summary-row6">
+        <span>Taxes</span><span>Rs.0.00</span>
+      </div>
+      <div class="summary-row6">
+        <span>Coupon Discount</span><span>Rs.200</span>
+      </div>
+
+      <hr>
+
+      <div class="summary-row6 total">
+        <span>Total</span><span>₹1000</span>
+      </div>
+
+      <button class="pay-btn" onclick="goToPayment()">Proceed to Pay</button>
+    </div>
+
+    <img src="Images/happy.png" class="product-img">
+  </div>
+
+</div>
+
+
+
+
+<!-- !-- Footer  -->
+
+
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Column 1 : Logo -->
+    <div class="footer-col logo-col">
+      <img src="Images/logo.png" alt="VibeyGifts Logo" class="footer-logo">
+      <p class="brand-text">VibeyGifts</p>
+    </div>
+
+    <!-- Column 2 : Customer Service -->
+    <div class="footer-col">
+      <h4>Customer service</h4>
+      <ul>
+        <li>My Account</li>
+        <li>Checkup</li>
+        <li>FAQ</li>
+        <li>Return</li>
+      </ul>
+    </div>
+
+    <!-- Column 3 : Company -->
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li>About us</li>
+        <li>Blogs</li>
+        <li>Contact us</li>
+        <li>Career</li>
+      </ul>
+    </div>
+
+    <!-- Column 4 : Our information -->
+    <div class="footer-col">
+      <h4>Our information</h4>
+      <ul>
+        <li>Privacy</li>
+        <li>Terms & Condition</li>
+        <li>Customer Feed back</li>
+      </ul>
+    </div>
+
+    <!-- Column 5 : Contact -->
+    <div class="footer-col contact-col">
+      <p><strong>Mobile:</strong> 123-456-789</p>
+      <p><strong>Email:</strong> Vibeygif@gmail.com</p>
+      <p><strong>Address:</strong> 12,,north city-001</p>
+
+      <div class="social-icons">
+        <i class="fab fa-whatsapp"></i>
+        <i class="fab fa-facebook-f"></i>
+        <i class="fab fa-instagram"></i>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Copyright -->
+  <div class="footer-bottom">
+    <p>© 2025 Gifty.co. All rights reserved.</p>
+    <p>Terms & Conditions | Privacy Policy</p>
+  </div>
+</footer>
+
+
+
+
+
+
+
+<!-- <script>
+function toggleFilter(titleEl) {
+  const box = titleEl.parentElement;
+  box.classList.toggle("active");
+}
+</script> -->
+
+
+
+<script src="script.js"></script>
+<script>
+  function goToPayment() {
+    window.location.href = "Payment.html"; // change page name if needed
+  }
+</script>
+
+
+
+</div>
+
+</body>
+</html>
+
+

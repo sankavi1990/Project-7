@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Payment</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="Style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+</head>
+<body>
+  <div class="animate-top-bottom">
+
+<header class="header">
+
+  <!-- LEFT: Logo -->
+  <div class="logo-section">
+    <img src="Images/logo.png" alt="Logo">
+    <p class="brand-text">VibeyGiftory</p>
+  </div>
+
+  <!-- CENTER: Nav + Search -->
+  <div class="center-section">
+
+    <nav class="nav-links">
+      <a href="Index.html">Home</a>
+      <a href="Categories.html">Categories</a>
+      <a href="Gallery.html">Gallery</a>
+      <a href="Blogs.html">Blogs</a>
+      <a href="ContactUs.html">Contact us</a>
+      <a href="AboutUs.html">About us</a>
+    </nav>
+
+    <!-- Search UNDER nav -->
+    <div class="search-box">
+      <input type="text" placeholder="Search">
+      <i class="fa fa-search"></i>
+    </div>
+
+  </div>
+
+  <!-- RIGHT: Register / Icons -->
+  <div class="actions">
+
+    <div class="icons" id="icons">
+     <img src="Images/user.png" alt="User" class="icon-img user-icon">
+      <i class="fa fa-heart"></i>
+      <i class="fa fa-shopping-cart"></i>
+      <i class="fa fa-bell"></i>
+    </div>
+
+    <button class="register-btn" id="registerBtn">Register</button>
+  </div>
+
+</header>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<h2 class="payment-title">Payment Selection</h2>
+
+<!-- TOP SECTION -->
+<div class="payment-top">
+  <img src="Images/happy.png" class="product-thumb">
+
+  <div class="product-info">
+    <p class="product-name">The Picture Frame set</p>
+  </div>
+
+  <div class="product-date">22 August 2025</div>
+  <div class="product-price">₹1000</div>
+</div>
+
+<!-- MIDDLE SECTION -->
+<div class="payment-middle">
+
+  <!-- ORDER SUMMARY -->
+  <div class="order-summary">
+    <h4>Order Summary</h4>
+    <p>Items <span>1</span></p>
+    <p>Subtotal <span>Rs.1200</span></p>
+    <p>Shipping <span>Rs.0.00</span></p>
+    <p>Taxes <span>Rs.0.00</span></p>
+    <p>Coupon Discount <span>Rs.200</span></p>
+    <hr>
+    <p class="total">Total <span>₹1000</span></p>
+  </div>
+
+  <!-- PAYMENT OPTIONS -->
+  <div class="payment-options">
+
+  <label class="pay-option">
+    <input type="radio" name="payment" checked>
+    <img src="Images/image 28.png">
+  </label>
+
+  <label class="pay-option">
+    <input type="radio" name="payment">
+    <img src="Images/image 29.png">
+  </label>
+
+  <label class="pay-option">
+    <input type="radio" name="payment">
+    <img src="Images/image 30.png">
+  </label>
+
+</div>
+
+
+</div>
+
+<!-- BOTTOM SECTION -->
+<div class="payment-bottom">
+
+  <img src="Images/happy.png" class="bottom-img">
+
+  <div class="payment-box" id="paymentBox">
+    <label>Name :</label>
+    <input type="text">
+
+    <label>Enter UPI ID</label>
+    <input type="text">
+    
+
+    <button class="proceed-btn" onclick="paymentSuccess()">Proceed</button>
+  </div>
+
+</div>
+
+
+
+
+
+
+<!-- !-- Footer  -->
+
+
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Column 1 : Logo -->
+    <div class="footer-col logo-col">
+      <img src="Images/logo.png" alt="VibeyGifts Logo" class="footer-logo">
+      <p class="brand-text">VibeyGifts</p>
+    </div>
+
+    <!-- Column 2 : Customer Service -->
+    <div class="footer-col">
+      <h4>Customer service</h4>
+      <ul>
+        <li>My Account</li>
+        <li>Checkup</li>
+        <li>FAQ</li>
+        <li>Return</li>
+      </ul>
+    </div>
+
+    <!-- Column 3 : Company -->
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li>About us</li>
+        <li>Blogs</li>
+        <li>Contact us</li>
+        <li>Career</li>
+      </ul>
+    </div>
+
+    <!-- Column 4 : Our information -->
+    <div class="footer-col">
+      <h4>Our information</h4>
+      <ul>
+        <li>Privacy</li>
+        <li>Terms & Condition</li>
+        <li>Customer Feed back</li>
+      </ul>
+    </div>
+
+    <!-- Column 5 : Contact -->
+    <div class="footer-col contact-col">
+      <p><strong>Mobile:</strong> 123-456-789</p>
+      <p><strong>Email:</strong> Vibeygif@gmail.com</p>
+      <p><strong>Address:</strong> 12,,north city-001</p>
+
+      <div class="social-icons">
+        <i class="fab fa-whatsapp"></i>
+        <i class="fab fa-facebook-f"></i>
+        <i class="fab fa-instagram"></i>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Copyright -->
+  <div class="footer-bottom">
+    <p>© 2025 Gifty.co. All rights reserved.</p>
+    <p>Terms & Conditions | Privacy Policy</p>
+  </div>
+</footer>
+
+
+
+
+
+
+
+<!-- <script>
+function toggleFilter(titleEl) {
+  const box = titleEl.parentElement;
+  box.classList.toggle("active");
+}
+</script> -->
+
+
+
+<script src="script.js"></script>
+<script>
+  function paymentSuccess() {
+    const box = document.getElementById("paymentBox");
+
+    box.style.background = "#000";
+    box.style.color = "#fff";
+    box.style.textAlign = "center";
+
+    box.innerHTML = `
+      <h3>✔ Payment Successful</h3>
+      <p>Thank you for your purchase</p>
+    `;
+
+    setTimeout(() => {
+      window.location.href = "Invoice.html";
+    }, 2000);
+  }
+</script>
+  </div>
+
+</body>
+</html>
+
+
